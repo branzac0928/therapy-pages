@@ -1,0 +1,35 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Book — Jan 1 Brunch</title><style>body{font-family:system-ui,sans-serif;margin:0;background:#0c2b23;color:#f5efe2;line-height:1.55}
+header,main{max-width:920px;margin:auto;padding:24px 20px}h1{font-size:34px;margin:8px 0}h2{color:#d4af37}
+.card{background:#123a2f;border:1px solid #d4af37;border-radius:14px;padding:18px;margin:14px 0}
+a.btn,button{display:inline-block;background:#d4af37;color:#0c2b23;border:0;border-radius:9px;padding:11px 18px;font-weight:800;text-decoration:none;cursor:pointer;margin:6px 6px 6px 0}
+input,select,textarea{width:100%;padding:11px;border-radius:8px;border:1px solid #d4af37;margin:6px 0 14px;box-sizing:border-box}
+label{font-weight:700}.gold{color:#d4af37}.muted{opacity:.85}nav a{color:#d4af37;margin-right:16px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.swatch{display:inline-block;width:34px;height:34px;border-radius:50%;margin-right:8px;border:2px solid #f5efe2;vertical-align:middle}
+</style></head><body>
+<header><nav><a href=index.html>Therapy</a><a href=booking.html>Book</a><a href=outfit-ideas.html>What To Wear</a></nav>
+<h1>New Year's Day Brunch</h1><p>Fri Jan 1, 2027 · 1–5 PM · $100/seat · pay by Dec 27 · no childcare</p>
+<p class=muted>One short form. No Google Form, no extra questions. Your seat is held when we confirm by email.</p></header>
+<main><form id=f class=card>
+<label>Your name</label><input name=name required>
+<label>Email</label><input name=email type=email required>
+<label>Phone</label><input name=phone type=tel required>
+<label>Seats</label><select name=seats id=seats><option>1</option><option>2</option><option>3</option><option>4</option></select>
+<label>Drink add-ons (per guest)</label><select name=drinks id=drinks>
+<option value=0>None — soft drinks included</option>
+<option value=45>Unlimited Bellini +$45 (1–3 PM)</option>
+<option value=25>Mimosa flight +$25</option>
+<option value=70>Both +$70</option></select>
+<label>Dietary needs / allergies</label><textarea name=dietary rows=2 placeholder="None, or tell us here"></textarea>
+<p><b>Total due by Dec 27: $<span id=total>100</span></b></p>
+<p>Not sure what to wear? <a class=gold href=outfit-ideas.html>See outfit ideas for the table</a></p>
+<button type=submit>Request My Seat</button>
+<p class=muted>Opens your email to Therapy with everything filled in — just hit send.</p>
+</form></main>
+<script>
+const s=document.getElementById('seats'),d=document.getElementById('drinks'),t=document.getElementById('total');
+function calc(){t.textContent=s.value*(100+ +d.value)}s.onchange=d.onchange=calc;calc();
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const x=new FormData(e.target);
+const body=`Name: ${x.get('name')}\nEmail: ${x.get('email')}\nPhone: ${x.get('phone')}\nSeats: ${x.get('seats')}\nDrink add-on per guest: $${x.get('drinks')}\nTotal due by Dec 27: $${t.textContent}\nDietary/allergies: ${x.get('dietary')||'None'}`;
+location.href='mailto:therapymeals@outlook.com?subject='+encodeURIComponent('Jan 1 Brunch Seat Request — '+x.get('name'))+'&body='+encodeURIComponent(body)};
+</script></body></html>
