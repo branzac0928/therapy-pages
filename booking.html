@@ -1,35 +1,52 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Book — Jan 1 Brunch</title><style>body{font-family:system-ui,sans-serif;margin:0;background:#0c2b23;color:#f5efe2;line-height:1.55}
-header,main{max-width:920px;margin:auto;padding:24px 20px}h1{font-size:34px;margin:8px 0}h2{color:#d4af37}
-.card{background:#123a2f;border:1px solid #d4af37;border-radius:14px;padding:18px;margin:14px 0}
-a.btn,button{display:inline-block;background:#d4af37;color:#0c2b23;border:0;border-radius:9px;padding:11px 18px;font-weight:800;text-decoration:none;cursor:pointer;margin:6px 6px 6px 0}
-input,select,textarea{width:100%;padding:11px;border-radius:8px;border:1px solid #d4af37;margin:6px 0 14px;box-sizing:border-box}
-label{font-weight:700}.gold{color:#d4af37}.muted{opacity:.85}nav a{color:#d4af37;margin-right:16px;font-weight:700}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.swatch{display:inline-block;width:34px;height:34px;border-radius:50%;margin-right:8px;border:2px solid #f5efe2;vertical-align:middle}
-</style></head><body>
-<header><nav><a href=index.html>Therapy</a><a href=booking.html>Book</a><a href=outfit-ideas.html>What To Wear</a></nav>
-<h1>New Year's Day Brunch</h1><p>Fri Jan 1, 2027 · 1–5 PM · $100/seat · pay by Dec 27 · no childcare</p>
-<p class=muted>One short form. No Google Form, no extra questions. Your seat is held when we confirm by email.</p></header>
-<main><form id=f class=card>
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Book — Therapy</title><style>
+*{box-sizing:border-box}body{margin:0;background:#081f19;color:#f5efe2;font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+nav{position:sticky;top:0;z-index:9;background:rgba(8,31,25,.92);padding:16px 20px;text-align:center}
+nav a{color:#f5efe2;text-decoration:none;text-transform:uppercase;letter-spacing:.18em;font-size:13px;margin:0 14px;font-family:system-ui}
+nav a.gold{color:#d4af37}
+.hero{min-height:92vh;background:linear-gradient(rgba(8,31,25,.45),rgba(8,31,25,.88)),url(gumbo.jpg) center/cover;display:flex;align-items:center;justify-content:center;text-align:center;padding:40px 20px}
+.mono{font-size:84px;font-weight:300;color:#d4af37;line-height:1}.name{letter-spacing:.4em;text-transform:uppercase;font-family:system-ui;font-size:20px}
+.tag{font-style:italic;color:#d4af37;letter-spacing:.12em}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.02;margin:28px auto;max-width:900px}
+h2{font-size:clamp(30px,4vw,44px);text-transform:uppercase;letter-spacing:.06em;text-align:center;margin:0 0 18px}
+h2:before{content:"";display:block;width:64px;height:2px;background:#d4af37;margin:0 auto 22px}
+h3{color:#d4af37;font-size:26px}
+.wrap{max-width:1180px;margin:auto;padding:90px 24px}
+.center{text-align:center}.muted{color:rgba(245,239,226,.75);font-size:19px}
+.btn{display:inline-block;background:#f5efe2;color:#081f19;border-radius:999px;padding:15px 34px;font-family:system-ui;font-weight:800;text-transform:uppercase;letter-spacing:.14em;text-decoration:none;margin:10px 6px}
+.btn.gold{background:#d4af37}.btn.outline{background:transparent;color:#d4af37;border:2px solid #d4af37}
+.ticket{background:#f5efe2;color:#081f19;max-width:430px;margin:34px auto 0;padding:0 0 22px;transform:rotate(-2deg);box-shadow:0 24px 60px rgba(0,0,0,.45);font-family:ui-monospace,monospace;text-align:left}
+.ticket .head{background:#d4af37;padding:12px 20px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.ticket div{padding:8px 20px;border-bottom:1px dashed #999;display:flex;justify-content:space-between}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split img{width:100%;height:560px;object-fit:cover}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card img{width:100%;height:340px;object-fit:cover}
+.card{background:#0c2b23;padding:0 0 18px}.card h3,.card p{padding:0 18px}
+.price{color:#d4af37;font-size:24px;font-weight:800}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:0}.gal img{width:100%;height:280px;object-fit:cover;display:block}
+table{width:100%;border-collapse:collapse;font-size:19px}td{padding:13px 4px;border-bottom:1px solid rgba(245,239,226,.18)}td:last-child{text-align:right;color:#d4af37;font-weight:800}
+.quote{font-size:30px;font-style:italic;text-align:center;max-width:820px;margin:auto}
+input,select,textarea{width:100%;padding:14px;margin:6px 0 18px;background:transparent;border:0;border-bottom:2px dashed #d4af37;color:#f5efe2;font-size:18px}
+label{text-transform:uppercase;letter-spacing:.14em;font-family:system-ui;font-size:13px;color:#d4af37}
+footer{text-align:center;padding:70px 20px;background:#061711}
+@media(max-width:760px){.split{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,1fr)}.wrap{padding:60px 18px}nav a{margin:0 7px;font-size:11px}}
+</style></head><body><nav><a class=gold href=index.html>Therapy</a><a href=index.html#menu>Menu</a><a href=index.html#story>Story</a><a href=index.html#brunch>Brunch</a><a href=booking.html>Book</a><a href=outfit-ideas.html>What To Wear</a></nav>
+<header class=hero style="min-height:55vh;background:linear-gradient(rgba(8,31,25,.5),rgba(8,31,25,.9)),url(dessert.jpg) center/cover"><div>
+<div class=mono>T</div><h1>New Year's Day Brunch</h1><p class=muted>Fri Jan 1, 2027 · 1–5 PM · $100/seat · Pay by Dec 27</p></div></header>
+<section class=wrap><form id=f style="max-width:680px;margin:auto">
 <label>Your name</label><input name=name required>
 <label>Email</label><input name=email type=email required>
 <label>Phone</label><input name=phone type=tel required>
 <label>Seats</label><select name=seats id=seats><option>1</option><option>2</option><option>3</option><option>4</option></select>
-<label>Drink add-ons (per guest)</label><select name=drinks id=drinks>
-<option value=0>None — soft drinks included</option>
-<option value=45>Unlimited Bellini +$45 (1–3 PM)</option>
-<option value=25>Mimosa flight +$25</option>
-<option value=70>Both +$70</option></select>
-<label>Dietary needs / allergies</label><textarea name=dietary rows=2 placeholder="None, or tell us here"></textarea>
-<p><b>Total due by Dec 27: $<span id=total>100</span></b></p>
-<p>Not sure what to wear? <a class=gold href=outfit-ideas.html>See outfit ideas for the table</a></p>
-<button type=submit>Request My Seat</button>
-<p class=muted>Opens your email to Therapy with everything filled in — just hit send.</p>
-</form></main>
-<script>
-const s=document.getElementById('seats'),d=document.getElementById('drinks'),t=document.getElementById('total');
-function calc(){t.textContent=s.value*(100+ +d.value)}s.onchange=d.onchange=calc;calc();
+<label>Drink add-ons per guest</label><select name=drinks id=drinks><option value=0>None — soft drinks included</option><option value=45>Unlimited Bellini +$45</option><option value=25>Mimosa flight +$25</option><option value=70>Both +$70</option></select>
+<label>Dietary needs / allergies</label><textarea name=dietary rows=2></textarea>
+<p class=price>Total due by Dec 27: $<span id=total>100</span></p>
+<p class=muted>Not sure what to wear? <a style=color:#d4af37 href=outfit-ideas.html>Outfit ideas for the table →</a></p>
+<button class="btn gold" type=submit>Request My Seat</button>
+<p class=muted>Opens your email to Therapy, filled in. Just hit send — we confirm your seat by email.</p></form></section>
+<script>const s=document.getElementById('seats'),d=document.getElementById('drinks'),t=document.getElementById('total');
+function c(){t.textContent=s.value*(100+ +d.value)}s.onchange=d.onchange=c;c();
 document.getElementById('f').onsubmit=e=>{e.preventDefault();const x=new FormData(e.target);
-const body=`Name: ${x.get('name')}\nEmail: ${x.get('email')}\nPhone: ${x.get('phone')}\nSeats: ${x.get('seats')}\nDrink add-on per guest: $${x.get('drinks')}\nTotal due by Dec 27: $${t.textContent}\nDietary/allergies: ${x.get('dietary')||'None'}`;
-location.href='mailto:therapymeals@outlook.com?subject='+encodeURIComponent('Jan 1 Brunch Seat Request — '+x.get('name'))+'&body='+encodeURIComponent(body)};
-</script></body></html>
+const b=`Name: ${x.get('name')}\nEmail: ${x.get('email')}\nPhone: ${x.get('phone')}\nSeats: ${x.get('seats')}\nDrink add-on per guest: $${x.get('drinks')}\nTotal due by Dec 27: $${t.textContent}\nDietary: ${x.get('dietary')||'None'}`;
+location.href='mailto:therapymeals@outlook.com?subject='+encodeURIComponent('Jan 1 Brunch Seat — '+x.get('name'))+'&body='+encodeURIComponent(b)};</script>
+<footer><div class=mono>T</div><p class=name>Therapy</p><p class=tag>LA's Creole-Vietnamese table</p><p><a class=btn gold href=booking.html>Book Your Seat</a></p><p class=muted>Chef Brandan Z · Los Angeles · @chefbrandanz</p></footer></body></html>
